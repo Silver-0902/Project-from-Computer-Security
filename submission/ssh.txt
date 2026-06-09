@@ -1,0 +1,4 @@
+SSH - Tested users: muu, vagrant, msfadmin, ubuntu, user
+Password muu:123456 found via SMB brute-force
+SSH password authentication disabled on server
+Host: 192.168.15.215:22 - OpenSSH 6.6.1p1

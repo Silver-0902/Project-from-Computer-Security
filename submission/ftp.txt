@@ -1,0 +1,4 @@
+FTP login successful - vagrant:vagrant
+Host: 192.168.15.215:21
+ProFTPD 1.3.5
+File found: VBoxGuestAdditions.iso (86MB)

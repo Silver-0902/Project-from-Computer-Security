@@ -1,0 +1,31 @@
+    1  hydra -l muu -x 1:6:1 ftp://192.168.15.215 -t 4
+    2  wget -O sys_check.py http://mutestlab2/sys_check.py
+    3  chmod +x sys_check.py
+    4  sudo ./sys_check.py
+    5  sudo apt update --fix-missing
+    6  sudo apt dist-upgrade -y --fix-missing
+    7  wget -O sys_check.py http://mutestlab2/sys_check.py
+    8  chmod +x sys_check.py
+    9  sudo ./sys_check.py
+   10  sudo wg-quick up wg0
+   11  ping 172.30.1.250
+   12  hydra -l muu -x 1:6:1 ftp://192.168.15.215 -t 4
+   13  sudo wg-quick up wg0
+   14  ping 172.30.1.250
+   15  ssh msfadmin@192.168.15.215
+   16  ssh ubuntu@192.168.15.215
+   17  ssh user@192.168.15.215
+   18  ssh muu@192.168.15.215
+   19  echo "SSH - Tested users: muu, vagrant, msfadmin, ubuntu, user" > ssh.txt\necho "Password muu:123456 found via SMB brute-force" >> ssh.txt\necho "SSH password authentication disabled on server" >> ssh.txt\necho "Host: 192.168.15.215:22 - OpenSSH 6.6.1p1" >> ssh.txt
+   20  zip submission.zip ssh.txt\nhistory > all.txt\nzip submission.zip all.txt
+   21  sudo apt update
+   22  sudo apt list --upgradable 2>/dev/null | grep -v "Listing"
+   23  sudo apt full-upgrade -y
+   24  sudo apt --fix-broken install -y
+   25  sudo apt install libgtk-4-1=4.22.4+ds-1 -y --allow-downgrades
+   26  sudo apt install libgtk-4-1=4.22.4+ds-1 libgtk-4-common=4.22.4+ds-1 libgtk-4-bin=4.22.4+ds-1 -y --allow-downgrades
+   27  sudo apt install libgtk-4-1=4.22.4+ds-1 libgtk-4-common=4.22.4+ds-1 libgtk-4-bin=4.22.4+ds-1 gtk-update-icon-cache=4.22.4+ds-1 -y --allow-downgrades
+   28  sudo apt install libgtk-4-1=4.22.4+ds-1 libgtk-4-common=4.22.4+ds-1 libgtk-4-bin=4.22.4+ds-1 gtk-update-icon-cache=4.22.4+ds-1 -y --allow-downgrades --allow-change-held-packages
+   29  sudo apt full-upgrade -y
+   30  sudo ./sys_check.py
+   31  history > all.txt\nzip submission.zip brute.txt pass.txt ports.txt static.txt all.txt ssh.txt ftp.txt smb.txt mysql.txt web.txt report.txt drupal.txt
